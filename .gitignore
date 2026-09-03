@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local scratch & test files
+test_*.py
+scan_*.py
+scanner.py
+check_*.py
+format_*.py
+github_setup.py
+
+# HTML result outputs & caches
+*.html
+!result_template.html
