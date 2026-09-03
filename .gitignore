@@ -9,6 +9,8 @@ scanner.py
 check_*.py
 format_*.py
 github_setup.py
+find_reval.py
+Result.js
 
 # HTML result outputs & caches
 *.html
