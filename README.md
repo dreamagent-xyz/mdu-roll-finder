@@ -77,7 +77,7 @@ sequenceDiagram
 
 Clone the repository:
 ```bash
-git clone https://github.com/vikrant-project/mdu-roll-finder.git
+git clone https://github.com/dreamagent-xyz/mdu-roll-finder.git
 cd mdu-roll-finder
 ```
 
